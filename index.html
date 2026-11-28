@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Juri Al-Beshri | Portfolio</title>
+<meta name="description" content="Portfolio of Juri Al-Beshri, software engineering student at Umm Al-Qura University. Projects, skills and contact.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Juri Al-Beshri | Portfolio">
+<meta property="og:description" content="Software engineering student at Umm Al-Qura University. Explore my projects, skills and contact details.">
+<meta property="og:image" content="https://YOUR-USERNAME.github.io/REPO/images/og.png">
+<meta property="og:url" content="https://YOUR-USERNAME.github.io/REPO/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#d3dfc8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23456646'/%3E%3Cpath d='M46 16C26 14 16 26 18 42c0 3 3 6 6 6 16 2 26-10 22-32z' fill='%23f8f5ec'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Pixelify+Sans:wght@500;600;700&family=DM+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Noto+Kufi+Arabic:wght@500;600;700&family=Reem+Kufi:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="doc" viewBox="0 0 56 50"><path d="M12 4h22l10 10v30a3 3 0 0 1-3 3H12a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3z"/><path d="M34 4v10h10"/><path d="M16 26h22M16 33h22M16 40h14"/></symbol>
+ <symbol id="fstar" viewBox="0 0 56 50"><path d="M4 12a4 4 0 0 1 4-4h14l5 6h21a4 4 0 0 1 4 4v22a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M4 20h48"/><path d="M28 24l3 6 6 1-4.5 4 1.3 6.5L28 38.5 22.2 41.5l1.3-6.5-4.5-4 6-1z"/></symbol>
+ <symbol id="fcode" viewBox="0 0 56 50"><path d="M4 12a4 4 0 0 1 4-4h14l5 6h21a4 4 0 0 1 4 4v22a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M4 20h48"/><path d="M22 27l-6 6 6 6M34 27l6 6-6 6M30 26l-4 14"/></symbol>
+ <symbol id="mail" viewBox="0 0 56 50"><rect x="6" y="10" width="44" height="30" rx="4"/><path d="M8 13l20 16 20-16"/></symbol>
+</svg>
+<div id="prog" aria-hidden="true"></div>
+
+<header id="top">
+ <div class="wrap">
+  <a class="brand off" href="#hero" data-t="brand">Juri Al-Beshri</a>
+  <nav id="nav" aria-label="Main">
+   <a href="#about" data-t="nav_about">About</a>
+   <a href="#skills" data-t="nav_skills">Skills</a>
+   <a href="#projects" data-t="nav_projects">Projects</a>
+   <a href="#contact" data-t="nav_contact">Contact</a>
+  </nav>
+  <div class="acts">
+   <button class="tbtn" id="lang" type="button"></button>
+   <button class="tbtn" id="theme" type="button" aria-pressed="false"></button>
+   <button class="tbtn" id="burger" type="button" aria-expanded="false" aria-controls="nav" data-aria="menu">&#9776;</button>
+  </div>
+ </div>
+</header>
+
+<main>
+<section id="hero">
+ <div class="wrap">
+  <p id="greet"></p>
+  <h1><span class="hname" data-t="hero_name">Juri Al&#8209;Beshri</span></h1>
+  <p class="sub" data-t="hero_role">Software Engineering Student</p>
+  <p class="lead" data-t="hero_text"></p>
+  <div class="ctas">
+   <a class="cta" href="#projects" id="cta"><span><b data-t="hero_cta">Explore My Projects</b></span><span class="arr" aria-hidden="true">&darr;</span></a>
+  </div>
+ </div>
+</section>
+
+<section class="s" id="about"><div class="wrap">
+ <article class="panel" id="panel-about">
+  <div class="win"><div class="winc">
+   <div class="phead"><button class="pc" data-toggle="about" data-aria="close" type="button">&times;</button><span class="pt">about.txt</span></div>
+   <div class="pbody">
+    <h2 data-t="about_h">About Me</h2>
+    <p class="story" data-t="about_text"></p>
+    <div class="ab">
+     <div class="abc"><h3 data-t="uni_h"></h3><p data-t="uni_text"></p></div>
+     <div class="abc"><h3 data-t="learning_h"></h3><ul class="ul" id="learning"></ul></div>
+     <div class="abc"><h3 data-t="interests_h"></h3><ul class="ul" id="interests"></ul></div>
+    </div>
+   </div>
+  </div></div>
+  <button class="file" data-toggle="about" type="button" aria-expanded="false" tabindex="-1"><svg><use href="#doc"/></svg><span><b data-t="about_h"></b><small data-t="open"></small></span><span class="pill" data-t="openPill"></span></button>
+ </article>
+</div></section>
+
+<section class="s alt" id="skills"><div class="wrap">
+ <article class="panel" id="panel-skills">
+  <div class="win"><div class="winc">
+   <div class="phead"><button class="pc" data-toggle="skills" data-aria="close" type="button">&times;</button><span class="pt">skills.folder</span></div>
+   <div class="pbody"><h2 data-t="skills_h">Skills</h2><div class="sk-grid" id="skillGrid"></div></div>
+  </div></div>
+  <button class="file" data-toggle="skills" type="button" aria-expanded="false" tabindex="-1"><svg><use href="#fstar"/></svg><span><b data-t="skills_h"></b><small data-t="open"></small></span><span class="pill" data-t="openPill"></span></button>
+ </article>
+</div></section>
+
+<section class="s" id="projects"><div class="wrap">
+ <article class="panel" id="panel-projects">
+  <div class="win"><div class="winc">
+   <div class="phead"><button class="pc" data-toggle="projects" data-aria="close" type="button">&times;</button><span class="pt">projects.folder</span></div>
+   <div class="pbody">
+    <h2 data-t="projects_h">Projects</h2>
+    <div class="filters" id="filters" role="group"></div>
+    <div class="cards" id="cards"></div>
+   </div>
+  </div></div>
+  <button class="file" data-toggle="projects" type="button" aria-expanded="false" tabindex="-1"><svg><use href="#fcode"/></svg><span><b data-t="projects_h"></b><small data-t="open"></small></span><span class="pill" data-t="openPill"></span></button>
+ </article>
+</div></section>
+
+<section class="s alt" id="contact"><div class="wrap">
+ <article class="panel" id="panel-contact">
+  <div class="win"><div class="winc">
+   <div class="phead"><button class="pc" data-toggle="contact" data-aria="close" type="button">&times;</button><span class="pt">contact.mail</span></div>
+   <div class="pbody">
+    <h2 data-t="contact_h">Let’s Connect!</h2>
+    <p class="intro" data-t="contact_text"></p>
+    <div class="cbtns">
+     <a class="btn" href="mailto:Jurirore@gmail.com" data-t="email_btn">Send an email</a>
+     <button class="btn ghost2" id="copy" type="button"></button>
+     <a class="btn ghost2" href="https://github.com/eng1JURI" target="_blank" rel="noopener" data-t="l_github">GitHub</a>
+     <a class="btn ghost2" href="https://www.linkedin.com/in/eng1JURI" target="_blank" rel="noopener" data-t="l_linkedin">LinkedIn</a>
+     <a class="btn ghost2" href="https://x.com/eng1JURI" target="_blank" rel="noopener" data-t="l_x">X</a>
+    </div>
+   </div>
+  </div></div>
+  <button class="file" data-toggle="contact" type="button" aria-expanded="false" tabindex="-1"><svg><use href="#mail"/></svg><span><b data-t="contact_h"></b><small data-t="open"></small></span><span class="pill" data-t="openPill"></span></button>
+ </article>
+</div></section>
+</main>
+
+<dialog id="pd" aria-labelledby="pdt">
+ <div class="dbody">
+  <button class="dx" data-x type="button" data-aria="closeDetails">&times;</button>
+  <p class="eyebrow" id="pdtype"></p>
+  <h3 id="pdt"></h3>
+  <div id="pdtags" class="tagrow"></div>
+  <div class="gal" id="pdg"></div>
+  <p id="pdd"></p>
+  <p class="note" id="pdn" hidden></p>
+  <div class="plinks"><a class="btn" id="pdl" target="_blank" rel="noopener" hidden></a><a class="btn ghost2" id="pdl2" target="_blank" rel="noopener" hidden></a></div>
+ </div>
+</dialog>
+
+<footer><div class="wrap"><span>&copy; <span id="year">2026</span> <span data-t="footer"></span></span><span></span></div></footer>
+<button id="up" type="button" data-aria="up" aria-label="Back to top">&uarr;</button>
+
+<script src="script.js"></script>
+</body>
+</html>
