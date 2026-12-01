@@ -85,34 +85,58 @@ const PROJECTS = [
 
 const EXPERIENCE = [
   {
-    icon: "i-grad", type: "education", present: true,
-    en: { title: "Software Engineering", org: "Umm Al-Qura University" },
-    ar: { title: "هندسة البرمجيات", org: "جامعة أم القرى" }
+    id: "uqu",
+    kind: "edu",
+    from: "",
+    to: "",
+    current: true,
+    en: { title: "Software Engineering", org: "Umm Al-Qura University", text: "", tags: [] },
+    ar: { title: "هندسة البرمجيات", org: "جامعة أم القرى", text: "", tags: [] }
   },
   {
-    icon: "i-layers", type: "project", present: true,
-    en: { title: "Graduation Project", org: "Path Up", desc: "An app that helps people with Down syndrome gain independence." },
-    ar: { title: "مشروع التخرج", org: "Path Up", desc: "تطبيق يساعد الأشخاص ذوي متلازمة داون على اكتساب الاستقلالية." }
+    id: "graduation",
+    kind: "project",
+    from: "",
+    to: "",
+    current: true,
+    en: { title: "Graduation Project", org: "Path Up", text: "An app that helps people with Down syndrome gain independence.", tags: [] },
+    ar: { title: "مشروع التخرج", org: "Path Up", text: "تطبيق يساعد الأشخاص ذوي متلازمة داون على الاستقلال بذاتهم.", tags: [] }
   },
   {
-    icon: "i-users", type: "club",
-    en: { title: "Reviewer and Proofreader", org: "Scientific Committee, Computer Club", desc: "Reviewing and proofreading everything in the camps: the slides, the presentation, the content to be said, and the deliverables." },
-    ar: { title: "مراجِعة ومدقّقة لغوية", org: "اللجنة العلمية، نادي الحاسبات", desc: "مراجعة وتدقيق كل ما يخص المعسكرات: الشرائح، والعرض التقديمي، والمحتوى المطروح، والمخرجات." }
+    id: "committee",
+    kind: "club",
+    from: "",
+    to: "",
+    current: false,
+    en: { title: "Reviewer and Proofreader", org: "Scientific Committee, Computer Club", text: "Reviewing and proofreading everything in the camps: the slides, the presentation, the content to be said, and the deliverables.", tags: [] },
+    ar: { title: "مراجِعة ومدقّقة", org: "اللجنة العلمية، نادي الحاسبات", text: "مراجعة وتدقيق كل ما يخص المعسكرات: الشرائح، والعرض، والكلام الذي سيُقال، والتسليمات.", tags: [] }
   },
   {
-    icon: "i-flag", type: "camp",
-    en: { title: "Ctrl+A Camp", org: "Computer Club", tags: ["UI Design track", "From Zero to Portfolio track"] },
-    ar: { title: "معسكر Ctrl+A", org: "نادي الحاسبات", tags: ["مسار تصميم الواجهات", "مسار من الصفر إلى البورتفوليو"] }
+    id: "control-a",
+    kind: "camp",
+    from: "",
+    to: "",
+    current: false,
+    en: { title: "Ctrl+A Camp", org: "Computer Club", text: "", tags: ["UI Design track", "From Scratch to Portfolio track"] },
+    ar: { title: "معسكر Ctrl+A", org: "نادي الحاسبات", text: "", tags: ["مسار تصميم الواجهات", "مسار من الصفر إلى البورتفوليو"] }
   },
   {
-    icon: "i-flag", type: "camp",
-    en: { title: "Software Exploitation Camp", org: "Computer Club and Tuwaiq Club" },
-    ar: { title: "معسكر استغلال البرمجيات", org: "نادي الحاسبات ونادي طويق" }
+    id: "exploitation",
+    kind: "camp",
+    from: "",
+    to: "",
+    current: false,
+    en: { title: "Software Exploitation Camp", org: "Computer Club and Tuwaiq Club", text: "", tags: [] },
+    ar: { title: "معسكر استغلال البرمجيات", org: "نادي الحاسبات ونادي طويق", text: "", tags: [] }
   },
   {
-    icon: "i-flag", type: "camp",
-    en: { title: "Summit Path Camp", org: "Tuwaiq Club", tags: ["Drones track", "Programming & Development track"] },
-    ar: { title: "معسكر مسار القمة", org: "نادي طويق", tags: ["مسار الدرونز", "مسار البرمجة والتطوير"] }
+    id: "summit",
+    kind: "camp",
+    from: "",
+    to: "",
+    current: false,
+    en: { title: "Summit Path Camp", org: "Tuwaiq Club", text: "", tags: ["Drones track", "Programming & Development track"] },
+    ar: { title: "معسكر مسار القمة", org: "نادي طويق", text: "", tags: ["مسار درونز", "مسار برمجة وتطوير"] }
   }
 ];
 
@@ -138,6 +162,7 @@ const I18N = {
     interests: ["Web and application development.", "Artificial Intelligence.", "Digital solution design."],
     exp_h: "Experience", present: "Present",
     type_education: "Education", type_project: "Project", type_club: "Club", type_camp: "Camp",
+    kind_edu: "Education", kind_club: "Club", kind_work: "Work", kind_camp: "Camp", kind_project: "Project", st_camps: "Camps", st_projects: "Projects", st_skills: "Skills",
     skills_h: "Skills",
     skillGroups: [
       ["Programming Languages", ["Java", "Python", "JavaScript", "PHP", "Dart"]],
@@ -177,6 +202,7 @@ const I18N = {
     interests: ["تطوير المواقع والتطبيقات.", "الذكاء الاصطناعي.", "تصميم الحلول الرقمية."],
     exp_h: "الخبرات", present: "حتى الآن",
     type_education: "تعليم", type_project: "مشروع", type_club: "نادي", type_camp: "معسكر",
+    kind_edu: "التعليم", kind_club: "نادي", kind_work: "عمل", kind_camp: "معسكر", kind_project: "مشروع", st_camps: "معسكرات", st_projects: "مشاريع", st_skills: "مهارات",
     skills_h: "المهارات",
     skillGroups: [
       ["لغات البرمجة", ["Java", "Python", "JavaScript", "PHP", "Dart"]],
@@ -231,15 +257,7 @@ const I18N = {
     $("skillGrid").innerHTML = t.skillGroups.map(function (g) {
       return '<div class="sk rv in"><h3>' + esc(g[0]) + '</h3><div class="tagrow">' + g[1].map(function (s) { return '<span class="tag">' + esc(s) + "</span>"; }).join("") + "</div></div>";
     }).join("");
-    $("expList").innerHTML = EXPERIENCE.map(function (e) {
-      var x = e[lang];
-      return '<li><span class="node" aria-hidden="true"><svg><use href="#' + e.icon + '"/></svg></span><div class="tlc">' +
-        '<div class="tlm"><span class="badge">' + esc(t["type_" + e.type]) + "</span>" + (e.present ? '<span class="date">' + esc(t.present) + "</span>" : "") + "</div>" +
-        "<h3>" + esc(x.title) + '</h3><p class="org">' + esc(x.org) + "</p>" +
-        (x.desc ? '<p class="desc">' + esc(x.desc) + "</p>" : "") +
-        (x.tags ? '<div class="tagrow">' + x.tags.map(function (g) { return '<span class="tag">' + esc(g) + "</span>"; }).join("") + "</div>" : "") +
-        "</div></li>";
-    }).join("");
+  
     setTheme(root.getAttribute("data-theme"), false);
   }
   function setLang(l, save) {
@@ -247,7 +265,7 @@ const I18N = {
     root.setAttribute("lang", l);
     root.setAttribute("dir", l === "ar" ? "rtl" : "ltr");
     if (save) store("lang", l);
-    renderStatic(); renderFilters(); renderCards();
+    renderStatic(); renderFilters(); renderCards(); renderTimeline(); renderStats();
     if (dlg.open) dlg.close();
   }
   $("lang").addEventListener("click", function () { setLang(lang === "en" ? "ar" : "en", true); });
@@ -357,27 +375,9 @@ const I18N = {
     }, { rootMargin: "-45% 0px -50% 0px" });
     ["about", "experience", "skills", "projects", "contact"].forEach(function (id) { spy.observe($(id)); });
   }
-  var tl = document.querySelector(".tl");
-  function updateTL() {
-    if (!tl) return;
-    var r = tl.getBoundingClientRect();
-    if (!r.height) return;
-    var mark = innerHeight * 0.5;
-    var p = Math.max(0, Math.min(1, (mark - r.top - 24) / (r.height - 48)));
-    tl.style.setProperty("--tlp", p);
-    [].forEach.call(tl.children, function (li) {
-      var n = li.querySelector(".node").getBoundingClientRect();
-      li.classList.toggle("on", n.top + n.height / 2 <= mark);
-    });
-  }
-  var tlq = false;
-  function qTL() { if (tlq) return; tlq = true; requestAnimationFrame(function () { tlq = false; updateTL(); }); }
-  window.addEventListener("resize", qTL);
-  document.addEventListener("click", function () { setTimeout(updateTL, 60); setTimeout(updateTL, 450); });
-  setTimeout(updateTL, 100);
+
   var prog = $("prog"), up = $("up");
   function onScroll() {
-    qTL();
   }
   window.addEventListener("scroll", onScroll, { passive: true });
   var brand = document.querySelector(".brand"), heroName = document.querySelector(".hname");
@@ -393,7 +393,65 @@ const I18N = {
     var io = new IntersectionObserver(function (es) { es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } }); }, { threshold: .08 });
     rv.forEach(function (el) { io.observe(el); });
   }
+  var ICONS = {
+    edu: '<svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 3 9 3 12 0v-5"/></svg>',
+    club: '<svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c3 0 5 2 5 5"/></svg>',
+    camp: '<svg viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 4h12l-2 4 2 4H5"/></svg>',
+    project: '<svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>',
+    work: '<svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 13h18"/></svg>'
+  };
 
+  function renderTimeline() {
+    var t = T();
+    $("tl").innerHTML = '<span class="tl-line"><i id="tlfill"></i></span>' + EXPERIENCE.map(function (e) {
+      var x = e[lang], when = "";
+      if (e.from || e.to || e.current) {
+        when = '<span class="ty">' + esc((e.from ? e.from + " - " : "") + (e.current ? t.present : e.to)) + "</span>";
+      }
+      return '<article class="ti"><span class="td">' + (ICONS[e.kind] || ICONS.work) + '</span><div class="tc"><div class="tm"><span class="tk">' + esc(t["kind_" + e.kind] || "") + "</span>" + when + "</div><h3>" + esc(x.title) + '</h3><p class="to">' + esc(x.org) + "</p>" + (x.text ? "<p>" + esc(x.text) + "</p>" : "") +
+        (x.tags && x.tags.length ? '<div class="tagrow">' + x.tags.map(function (g) { return '<span class="tag">' + esc(g) + "</span>"; }).join("") + "</div>" : "") + "</div></article>";
+    }).join("");
+    tlScroll();
+  }
+  function tlScroll() {
+    var tl = $("tl"), fill = $("tlfill");
+    if (!tl || !fill || !tl.offsetHeight) return;
+    var r = tl.getBoundingClientRect(), p = Math.max(0, Math.min(1, (innerHeight * 0.7 - r.top) / r.height));
+    fill.style.height = (p * 100) + "%";
+    tl.querySelectorAll(".ti").forEach(function (it) {
+      it.classList.toggle("on", reduce || it.getBoundingClientRect().top < innerHeight * 0.78);
+    });
+  }
+  window.addEventListener("scroll", tlScroll, { passive: true });
+  window.addEventListener("resize", tlScroll);
+  document.addEventListener("click", function (e) { if (e.target.closest("[data-toggle]")) setTimeout(tlScroll, 700); });
+
+  function skillCount() {
+    var u = {};
+    I18N.en.skillGroups.forEach(function (g) { g[1].forEach(function (k) { u[k] = 1; }); });
+    return Object.keys(u).length;
+  }
+  var statsDone = false;
+  function statVals() {
+    return { camps: EXPERIENCE.filter(function (e) { return e.kind === "camp"; }).length, projects: PROJECTS.length, skills: skillCount() };
+  }
+  function renderStats() {
+    var v = statVals();
+    document.querySelectorAll("#stats [data-k]").forEach(function (el) { el.textContent = statsDone ? v[el.dataset.k] : 0; });
+  }
+  function countUp() {
+    if (statsDone) return;
+    statsDone = true;
+    var v = statVals();
+    document.querySelectorAll("#stats [data-k]").forEach(function (el) {
+      var n = v[el.dataset.k], i = 0;
+      if (reduce || !n) { el.textContent = n; return; }
+      var iv = setInterval(function () { i++; el.textContent = i; if (i >= n) clearInterval(iv); }, 240);
+    });
+  }
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (es, o) { if (es[0].isIntersecting) { countUp(); o.disconnect(); } }, { threshold: 0.4 }).observe($("stats"));
+  } else { countUp(); }
   var savedT = read("theme"), savedL = read("lang");
   root.setAttribute("data-theme", savedT || (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
   setLang(savedL || ((navigator.language || "").slice(0, 2) === "ar" ? "ar" : "en"), false);
