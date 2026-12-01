@@ -117,7 +117,7 @@ const EXPERIENCE = [
     from: "",
     to: "",
     current: false,
-    en: { title: "Ctrl+A Camp", org: "Computer Club", text: "", tags: ["UI Design track", "From Scratch to Portfolio track"] },
+    en: { title: "Ctrl+A Camp", org: "Computer Club", text: "", tags: ["UI Design track", "From Zero to Portfolio track"] },
     ar: { title: "معسكر Ctrl+A", org: "نادي الحاسبات", text: "", tags: ["مسار تصميم الواجهات", "مسار من الصفر إلى البورتفوليو"] }
   },
   {
