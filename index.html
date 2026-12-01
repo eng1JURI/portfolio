@@ -24,6 +24,24 @@
  <symbol id="fstar" viewBox="0 0 56 50"><path d="M4 12a4 4 0 0 1 4-4h14l5 6h21a4 4 0 0 1 4 4v22a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M4 20h48"/><path d="M28 24l3 6 6 1-4.5 4 1.3 6.5L28 38.5 22.2 41.5l1.3-6.5-4.5-4 6-1z"/></symbol>
  <symbol id="fcode" viewBox="0 0 56 50"><path d="M4 12a4 4 0 0 1 4-4h14l5 6h21a4 4 0 0 1 4 4v22a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M4 20h48"/><path d="M22 27l-6 6 6 6M34 27l6 6-6 6M30 26l-4 14"/></symbol>
  <symbol id="mail" viewBox="0 0 56 50"><rect x="6" y="10" width="44" height="30" rx="4"/><path d="M8 13l20 16 20-16"/></symbol>
+ <symbol id="ftl" viewBox="0 0 56 50"><path d="M16 8v34"/><circle cx="16" cy="12" r="4"/><circle cx="16" cy="38" r="4"/><path d="M27 12h20M27 25h14M27 38h20"/></symbol>
+ <symbol id="i-grad" viewBox="0 0 24 24">
+  <path d="M21.42 10.92a1 1 0 0 0-.02-1.84L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0z"/>
+  <path d="M22 10v6"/>
+  <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>
+ </symbol>
+ <symbol id="i-layers" viewBox="0 0 24 24">
+  <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.9a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/>
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/>
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/>
+ </symbol>
+ <symbol id="i-users" viewBox="0 0 24 24">
+  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+  <circle cx="9" cy="7" r="4"/>
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+ </symbol>
+ <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 22V3h13l-3 5 3 5H5""/></symbol>
 </svg>
 <div id="prog" aria-hidden="true"></div>
 
@@ -32,6 +50,7 @@
   <a class="brand off" href="#hero" data-t="brand">Juri Al-Beshri</a>
   <nav id="nav" aria-label="Main">
    <a href="#about" data-t="nav_about">About</a>
+   <a href="#experience" data-t="nav_experience">Experience</a>
    <a href="#skills" data-t="nav_skills">Skills</a>
    <a href="#projects" data-t="nav_projects">Projects</a>
    <a href="#contact" data-t="nav_contact">Contact</a>
@@ -75,7 +94,17 @@
  </article>
 </div></section>
 
-<section class="s alt" id="skills"><div class="wrap">
+<section class="s" id="experience"><div class="wrap">
+ <article class="panel" id="panel-experience">
+  <div class="win"><div class="winc">
+   <div class="phead"><button class="pc" data-toggle="experience" data-aria="close" type="button">&times;</button><span class="pt">experience.timeline</span></div>
+   <div class="pbody"><h2 data-t="exp_h">Experience</h2><ol class="tl" id="expList"></ol></div>
+  </div></div>
+  <button class="file" data-toggle="experience" type="button" aria-expanded="false" tabindex="-1"><svg><use href="#ftl"/></svg><span><b data-t="exp_h"></b><small data-t="open"></small></span><span class="pill" data-t="openPill"></span></button>
+ </article>
+</div></section>
+
+<section class="s" id="skills"><div class="wrap">
  <article class="panel" id="panel-skills">
   <div class="win"><div class="winc">
    <div class="phead"><button class="pc" data-toggle="skills" data-aria="close" type="button">&times;</button><span class="pt">skills.folder</span></div>
@@ -99,12 +128,12 @@
  </article>
 </div></section>
 
-<section class="s alt" id="contact"><div class="wrap">
+<section class="s" id="contact"><div class="wrap">
  <article class="panel" id="panel-contact">
   <div class="win"><div class="winc">
    <div class="phead"><button class="pc" data-toggle="contact" data-aria="close" type="button">&times;</button><span class="pt">contact.mail</span></div>
    <div class="pbody">
-    <h2 data-t="contact_h">Let’s Connect!</h2>
+    <h2 data-t="contact_h">Let's Connect!</h2>
     <p class="intro" data-t="contact_text"></p>
     <div class="cbtns">
      <a class="btn" href="mailto:Jurirore@gmail.com" data-t="email_btn">Send an email</a>

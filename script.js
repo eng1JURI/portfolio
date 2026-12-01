@@ -83,11 +83,44 @@ const PROJECTS = [
   }
 ];
 
+const EXPERIENCE = [
+  {
+    icon: "i-grad", type: "education", present: true,
+    en: { title: "Software Engineering", org: "Umm Al-Qura University" },
+    ar: { title: "هندسة البرمجيات", org: "جامعة أم القرى" }
+  },
+  {
+    icon: "i-layers", type: "project", present: true,
+    en: { title: "Graduation Project", org: "Path Up", desc: "An app that helps people with Down syndrome gain independence." },
+    ar: { title: "مشروع التخرج", org: "Path Up", desc: "تطبيق يساعد الأشخاص ذوي متلازمة داون على اكتساب الاستقلالية." }
+  },
+  {
+    icon: "i-users", type: "club",
+    en: { title: "Reviewer and Proofreader", org: "Scientific Committee, Computer Club", desc: "Reviewing and proofreading everything in the camps: the slides, the presentation, the content to be said, and the deliverables." },
+    ar: { title: "مراجِعة ومدقّقة لغوية", org: "اللجنة العلمية، نادي الحاسبات", desc: "مراجعة وتدقيق كل ما يخص المعسكرات: الشرائح، والعرض التقديمي، والمحتوى المطروح، والمخرجات." }
+  },
+  {
+    icon: "i-flag", type: "camp",
+    en: { title: "Ctrl+A Camp", org: "Computer Club", tags: ["UI Design track", "From Zero to Portfolio track"] },
+    ar: { title: "معسكر Ctrl+A", org: "نادي الحاسبات", tags: ["مسار تصميم الواجهات", "مسار من الصفر إلى البورتفوليو"] }
+  },
+  {
+    icon: "i-flag", type: "camp",
+    en: { title: "Software Exploitation Camp", org: "Computer Club and Tuwaiq Club" },
+    ar: { title: "معسكر استغلال البرمجيات", org: "نادي الحاسبات ونادي طويق" }
+  },
+  {
+    icon: "i-flag", type: "camp",
+    en: { title: "Summit Path Camp", org: "Tuwaiq Club", tags: ["Drones track", "Programming & Development track"] },
+    ar: { title: "معسكر مسار القمة", org: "نادي طويق", tags: ["مسار الدرونز", "مسار البرمجة والتطوير"] }
+  }
+];
+
 const I18N = {
   en: {
     docTitle: "Juri Al-Beshri | Portfolio",
     brand: "Juri Al-Beshri",
-    nav_about: "About", nav_skills: "Skills", nav_projects: "Projects", nav_contact: "Contact",
+    nav_about: "About", nav_experience: "Experience", nav_skills: "Skills", nav_projects: "Projects", nav_contact: "Contact",
     langBtn: "العربية", themeDark: "\u263E Dark", themeLight: "\u2600 Light",
     greet: ["Good night", "Good morning", "Good afternoon", "Good evening"],
     hero_name: "Juri Al\u2011Beshri",
@@ -103,6 +136,8 @@ const I18N = {
     learning: ["Application UI development.", "Web development.", "Requirements analysis.", "UML diagram design."],
     interests_h: "Interests",
     interests: ["Web and application development.", "Artificial Intelligence.", "Digital solution design."],
+    exp_h: "Experience", present: "Present",
+    type_education: "Education", type_project: "Project", type_club: "Club", type_camp: "Camp",
     skills_h: "Skills",
     skillGroups: [
       ["Programming Languages", ["Java", "Python", "JavaScript", "PHP", "Dart"]],
@@ -124,7 +159,7 @@ const I18N = {
   ar: {
     docTitle: "جوري البشري | البورتفوليو",
     brand: "جوري البشري",
-    nav_about: "عني", nav_skills: "المهارات", nav_projects: "المشاريع", nav_contact: "التواصل",
+    nav_about: "عني", nav_experience: "الخبرات", nav_skills: "المهارات", nav_projects: "المشاريع", nav_contact: "التواصل",
     langBtn: "English", themeDark: "\u263E داكن", themeLight: "\u2600 فاتح",
     greet: ["مساء الخير", "صباح الخير", "مساء الخير", "مساء الخير"],
     hero_name: "جوري البشري",
@@ -140,6 +175,8 @@ const I18N = {
     learning: ["تطوير واجهات التطبيقات.", "تطوير المواقع الإلكترونية.", "تحليل المتطلبات.", "تصميم مخططات UML."],
     interests_h: "اهتماماتي",
     interests: ["تطوير المواقع والتطبيقات.", "الذكاء الاصطناعي.", "تصميم الحلول الرقمية."],
+    exp_h: "الخبرات", present: "حتى الآن",
+    type_education: "تعليم", type_project: "مشروع", type_club: "نادي", type_camp: "معسكر",
     skills_h: "المهارات",
     skillGroups: [
       ["لغات البرمجة", ["Java", "Python", "JavaScript", "PHP", "Dart"]],
@@ -193,6 +230,15 @@ const I18N = {
     $("interests").innerHTML = t.interests.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("");
     $("skillGrid").innerHTML = t.skillGroups.map(function (g) {
       return '<div class="sk rv in"><h3>' + esc(g[0]) + '</h3><div class="tagrow">' + g[1].map(function (s) { return '<span class="tag">' + esc(s) + "</span>"; }).join("") + "</div></div>";
+    }).join("");
+    $("expList").innerHTML = EXPERIENCE.map(function (e) {
+      var x = e[lang];
+      return '<li><span class="node" aria-hidden="true"><svg><use href="#' + e.icon + '"/></svg></span><div class="tlc">' +
+        '<div class="tlm"><span class="badge">' + esc(t["type_" + e.type]) + "</span>" + (e.present ? '<span class="date">' + esc(t.present) + "</span>" : "") + "</div>" +
+        "<h3>" + esc(x.title) + '</h3><p class="org">' + esc(x.org) + "</p>" +
+        (x.desc ? '<p class="desc">' + esc(x.desc) + "</p>" : "") +
+        (x.tags ? '<div class="tagrow">' + x.tags.map(function (g) { return '<span class="tag">' + esc(g) + "</span>"; }).join("") + "</div>" : "") +
+        "</div></li>";
     }).join("");
     setTheme(root.getAttribute("data-theme"), false);
   }
@@ -309,14 +355,29 @@ const I18N = {
         }
       });
     }, { rootMargin: "-45% 0px -50% 0px" });
-    ["about", "skills", "projects", "contact"].forEach(function (id) { spy.observe($(id)); });
+    ["about", "experience", "skills", "projects", "contact"].forEach(function (id) { spy.observe($(id)); });
   }
-
+  var tl = document.querySelector(".tl");
+  function updateTL() {
+    if (!tl) return;
+    var r = tl.getBoundingClientRect();
+    if (!r.height) return;
+    var mark = innerHeight * 0.5;
+    var p = Math.max(0, Math.min(1, (mark - r.top - 24) / (r.height - 48)));
+    tl.style.setProperty("--tlp", p);
+    [].forEach.call(tl.children, function (li) {
+      var n = li.querySelector(".node").getBoundingClientRect();
+      li.classList.toggle("on", n.top + n.height / 2 <= mark);
+    });
+  }
+  var tlq = false;
+  function qTL() { if (tlq) return; tlq = true; requestAnimationFrame(function () { tlq = false; updateTL(); }); }
+  window.addEventListener("resize", qTL);
+  document.addEventListener("click", function () { setTimeout(updateTL, 60); setTimeout(updateTL, 450); });
+  setTimeout(updateTL, 100);
   var prog = $("prog"), up = $("up");
   function onScroll() {
-    var y = window.scrollY, h = document.documentElement.scrollHeight - innerHeight;
-    prog.style.width = (h > 0 ? y / h * 100 : 0) + "%";
-    up.classList.toggle("show", y > 600);
+    qTL();
   }
   window.addEventListener("scroll", onScroll, { passive: true });
   var brand = document.querySelector(".brand"), heroName = document.querySelector(".hname");

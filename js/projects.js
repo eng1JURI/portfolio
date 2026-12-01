@@ -1,8 +1,4 @@
-/* Projects data file.
-   To add a project: copy one block, change the values, and save.
-   - category: used by the filter buttons (the buttons are created automatically)
-   - images: list of pictures shown in the details window (first one is the card picture unless "cover" is set)
-   - link / linkLabel: leave link empty ("") to hide the button */
+
 const PROJECTS = [
   {
     id: "mytask",
